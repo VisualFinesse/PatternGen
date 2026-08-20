@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>foster-patterns — Example Gallery</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #111;
+      color: #eee;
+      padding: 2rem;
+    }
+    header {
+      margin-bottom: 2.5rem;
+    }
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 0.35rem;
+    }
+    header p {
+      color: #888;
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #2a2a2a;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #555; }
+    .card img {
+      width: 100%;
+      display: block;
+      height: 220px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 0.9rem 1rem;
+    }
+    .card-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    .card-desc {
+      font-size: 0.78rem;
+      color: #888;
+      margin-bottom: 0.6rem;
+    }
+    .card-meta {
+      display: flex;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+    }
+    .badge {
+      background: #2a2a2a;
+      border: 1px solid #3a3a3a;
+      border-radius: 4px;
+      padding: 2px 7px;
+      color: #aaa;
+    }
+    .badge.tileable { color: #6BCB77; border-color: #2a4a2a; background: #152015; }
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      color: #444;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>foster-patterns</h1>
+    <p>19 generated patterns · grid layout · foster-ts-shapes renderer</p>
+  </header>
+  <div class="grid">
+    <div class="card">
+      <img src="polka-dots.svg" alt="Polka Dots" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Polka Dots</div>
+        <div class="card-desc">Clean grid · circles · no jitter</div>
+        <div class="card-meta">
+          <span class="badge">80 shapes</span>
+          <span class="badge tileable">tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="mosaic.svg" alt="Mosaic" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Mosaic</div>
+        <div class="card-desc">High jitter · squares + rectangles · earthy tones</div>
+        <div class="card-meta">
+          <span class="badge">63 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="confetti.svg" alt="Confetti" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Confetti</div>
+        <div class="card-desc">Mixed shapes · high jitter · party palette</div>
+        <div class="card-meta">
+          <span class="badge">108 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="honeycomb.svg" alt="Honeycomb" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Honeycomb</div>
+        <div class="card-desc">Polygon hexagons · clean grid · golden palette</div>
+        <div class="card-meta">
+          <span class="badge">88 shapes</span>
+          <span class="badge tileable">tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="organic.svg" alt="Organic" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Organic</div>
+        <div class="card-desc">Blobs · gentle jitter · soft greens + teals</div>
+        <div class="card-meta">
+          <span class="badge">48 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="memphis.svg" alt="Memphis" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Memphis</div>
+        <div class="card-desc">All shapes · high distort · bold 80s palette</div>
+        <div class="card-meta">
+          <span class="badge">80 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="midnight.svg" alt="Midnight" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Midnight</div>
+        <div class="card-desc">Circles · dark background · cool indigo palette</div>
+        <div class="card-meta">
+          <span class="badge">108 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="circuit.svg" alt="Circuit Board" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Circuit Board</div>
+        <div class="card-desc">Octagons + squares · tight grid · neon on dark</div>
+        <div class="card-meta">
+          <span class="badge">140 shapes</span>
+          <span class="badge tileable">tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="terrazzo.svg" alt="Terrazzo" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Terrazzo</div>
+        <div class="card-desc">Blobs + triangles + circles · high jitter · stone palette</div>
+        <div class="card-meta">
+          <span class="badge">99 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="cosmic.svg" alt="Cosmic" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Cosmic</div>
+        <div class="card-desc">Blobs + ovals · bezier curves · deep space palette</div>
+        <div class="card-meta">
+          <span class="badge">42 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="pastel-pop.svg" alt="Pastel Pop" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Pastel Pop</div>
+        <div class="card-desc">Mixed shapes · medium jitter · soft pastels</div>
+        <div class="card-meta">
+          <span class="badge">80 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="starburst.svg" alt="Starburst" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Starburst</div>
+        <div class="card-desc">Triangles + polygons · dense tight grid · fiery palette</div>
+        <div class="card-meta">
+          <span class="badge">165 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="scatter-confetti.svg" alt="Scatter Confetti" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Scatter Confetti</div>
+        <div class="card-desc">Pure scatter · mixed shapes · no overlap · party palette</div>
+        <div class="card-meta">
+          <span class="badge">120 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="waves.svg" alt="Waves" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Waves</div>
+        <div class="card-desc">3-lane sine wave · circles + ovals · teal palette</div>
+        <div class="card-meta">
+          <span class="badge">60 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="starburst-radial.svg" alt="Starburst Radial" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Starburst Radial</div>
+        <div class="card-desc">5 concentric rings · triangles + polygons · fiery palette</div>
+        <div class="card-meta">
+          <span class="badge">84 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="vortex.svg" alt="Vortex" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Vortex</div>
+        <div class="card-desc">Logarithmic spiral · 4 turns · deep space palette</div>
+        <div class="card-meta">
+          <span class="badge">60 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="organic-pack.svg" alt="Organic Pack" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Organic Pack</div>
+        <div class="card-desc">Circle-packing · blobs · soft cellular greens</div>
+        <div class="card-meta">
+          <span class="badge">55 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="honeycomb-brick.svg" alt="Honeycomb Brick" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Honeycomb Brick</div>
+        <div class="card-desc">Brick offset grid · hexagon polygons · golden palette</div>
+        <div class="card-meta">
+          <span class="badge">80 shapes</span>
+          <span class="badge tileable">tileable</span>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="path-wave.svg" alt="Path Wave" loading="lazy">
+      <div class="card-body">
+        <div class="card-title">Path Wave</div>
+        <div class="card-desc">Bezier path distribution · circles + ovals · ocean palette</div>
+        <div class="card-meta">
+          <span class="badge">40 shapes</span>
+          <span class="badge">non-tileable</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>foster-patterns v0.1.0 · foster-ts-shapes renderer · all output deterministic</footer>
+</body>
+</html>
